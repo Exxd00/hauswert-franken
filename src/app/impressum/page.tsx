@@ -18,7 +18,7 @@ export default function ImpressumPage() {
             <div className="max-w-3xl mx-auto prose prose-lg">
               <h1 className="text-4xl text-primary mb-8">Impressum</h1>
 
-              <h2>Angaben gemäß § 5 TMG</h2>
+              <h2>Angaben gemäß § 5 DDG</h2>
               <p>
                 RD Frankenbau<br />
                 Wilderstraße 19<br />
@@ -50,22 +50,11 @@ export default function ImpressumPage() {
                 Verliehen in: Deutschland
               </p>
 
-              <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+              <h2>Verantwortlich für den Inhalt</h2>
               <p>
                 Roberto Dreger<br />
                 Wilderstraße 19<br />
                 90408 Nürnberg
-              </p>
-
-              <h2>EU-Streitschlichtung</h2>
-              <p>
-                Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
-                <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
-                  https://ec.europa.eu/consumers/odr/
-                </a>
-              </p>
-              <p>
-                Unsere E-Mail-Adresse finden Sie oben im Impressum.
               </p>
 
               <h2>Verbraucherstreitbeilegung/Universalschlichtungsstelle</h2>
@@ -76,17 +65,7 @@ export default function ImpressumPage() {
 
               <h2>Haftung für Inhalte</h2>
               <p>
-                Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten
-                nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als
-                Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
-                Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige
-                Tätigkeit hinweisen.
-              </p>
-              <p>
-                Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den
-                allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch
-                erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei
-                Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+                Für eigene Inhalte auf diesen Seiten sind wir nach den allgemeinen Gesetzen verantwortlich.
               </p>
 
               <h2>Haftung für Links</h2>
